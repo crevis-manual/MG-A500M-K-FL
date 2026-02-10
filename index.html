@@ -171,16 +171,16 @@
                 Utilizes the 4th generation IMX547 sensor with a back-illuminated structure for superior imaging quality in a compact 1/1.8" format.
             </div>
             <div class="feature-item">
-                <strong>High-Speed 22 fps</strong>
-                Supports high frame rate imaging at full resolution, optimized for fast-moving production lines and real-time analysis.
+                <strong>GigE Vision Standard</strong>
+                Fully compliant with GigE Vision 1.2 and GenICam standards, allowing for seamless integration with universal software libraries.
             </div>
             <div class="feature-item">
-                <strong>GigE Vision & PoE</strong>
-                Standard-compliant interface with Power over Ethernet support, ensuring easy integration and reduced system cost.
+                <strong>Advanced PoE Capability</strong>
+                Simplifies deployment with Power over Ethernet, reducing cabling complexity while maintaining high data reliability.
             </div>
             <div class="feature-item">
-                <strong>Industrial Reliability</strong>
-                Robust hardware design with a 3-year warranty, built to withstand vibration, shock, and varied environmental conditions.
+                <strong>Compact Industrial Design</strong>
+                A rugged 29x29x40mm housing ensures the camera can be integrated into space-critical machinery without sacrificing thermal performance.
             </div>
         </div>
     </section>
@@ -207,12 +207,37 @@
         </div>
     </section>
 
-    <section id="interface">
+   <section id="interface">
         <h2>5. Interface & Pin Map</h2>
-        <h3>5.1 6-Pin Circular Connector Pin Assignment</h3>
+        
+        <h3>5.1 Back Panel Layout</h3>
         <div class="interface-card">
             <div class="interface-visual">
-                <img src="images/6pin.png" class="img-pinmap" alt="6-Pin Assignment">
+                <img src="images/backpanel.png" class="img-backpanel" alt="Back Panel View" onerror="this.style.background='#f9f9f9'">
+                <p class="caption">Camera Back Panel</p>
+            </div>
+            <div class="interface-table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 15%;" class="text-center">NO.</th>
+                            <th style="width: 45%;">Name</th>
+                            <th>Remark</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="text-center">1</td><td>Gigabit Ethernet Connector</td><td>RJ45 with PoE</td></tr>
+                        <tr><td class="text-center">2</td><td>Power & External I/O</td><td>6-Pin Hirose compatible</td></tr>
+                        <tr><td class="text-center">3, 4</td><td>Status LED Indicators</td><td>Link/Active Status</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <h3>5.2 6-Pin Circular Connector Pin Assignment</h3>
+        <div class="interface-card">
+            <div class="interface-visual">
+                <img src="images/6pin.png" class="img-pinmap" alt="6-Pin Assignment" onerror="this.style.background='#f9f9f9'">
                 <p class="caption">6-Pin Connector</p>
             </div>
             <div class="interface-table-wrapper">
@@ -259,7 +284,7 @@
                 <tr><th>Frame Rate (Max.)</th><td colspan="2">22 fps</td></tr>
                 <tr><th>SNR</th><td>38 dB</td><td>39 dB</td></tr>
                 <tr><th>Scanning Method</th><td>Full/ROI/Reverse/Decimation/Binning</td><td>Full/ROI/Reverse/Decimation</td></tr>
-                <tr><th>Pixel Data Format</th><td>Mono 8/10/12, Mono 10/12 Packed</td><td>Bayer RG 8/10/12, YUV422 Packed 등</td></tr>
+                <tr><th>Pixel Data Format</th><td>Mono 8/10/12, Mono 10/12 Packed</td><td>Bayer RG 8/10/12, YUV422 Packed</td></tr>
             </tbody>
         </table>
 
@@ -270,7 +295,8 @@
                 <tr><th>Shutter Speed</th><td colspan="2">1 µs ~ 3 sec</td></tr>
                 <tr><th>Gain Control</th><td colspan="2">Analog/Digital : 0 ~ 24 dB (1x ~ 16x)</td></tr>
                 <tr><th>Black Level</th><td colspan="2">Analog/Digital : 0 ~ 4095 (12-bit)</td></tr>
-                <tr><th>Functions</th><td colspan="2">GainAuto, ExposureAuto, Noise Reduction, Line Debouncer 등</td></tr>
+                <tr><th>Gamma / LUT</th><td colspan="2">Adjustable Gamma and 12-bit LUT</td></tr>
+                <tr><th>Functions</th><td colspan="2">GainAuto, ExposureAuto, Noise Reduction, Line Debouncer</td></tr>
             </tbody>
         </table>
 
@@ -280,9 +306,11 @@
                 <tr><th style="width: 30%;">Interface</th><td colspan="2">Ethernet 1000 Base-T (GigE Vision Standard)</td></tr>
                 <tr><th>Power Supply</th><td colspan="2">12VDC ± 10% or PoE</td></tr>
                 <tr><th>Consumption</th><td colspan="2">DC : < 3.1 W / PoE : < 3.6 W</td></tr>
+                <tr><th>Dimension / Weight</th><td colspan="2">29 x 29 x 40 mm / Weight < 65 g</td></tr>
                 <tr><th>Operating Temp.</th><td colspan="2">0°C ~ +50°C (at housing)</td></tr>
                 <tr><th>Vibration / Shock</th><td colspan="2">10.0 G (98 m/s²) / 20.0 G (196 m/s²)</td></tr>
-                <tr><th>Standard</th><td colspan="2">CE, FCC, RoHS, WEEE, UL, KC</td></tr>
+                <tr><th>Standard</th><td colspan="2">CE, FCC, RoHS, WEEE, UL</td></tr>
+                <tr><th>IP rating</th><td colspan="2">IP30</td></tr>
             </tbody>
         </table>
         </div>
@@ -306,4 +334,5 @@
 </div>
 
 </body>
+
 </html>
